@@ -24,6 +24,20 @@ header{position:sticky;top:0;z-index:10;background:rgba(247,245,251,.92);backdro
 .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
 .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.3rem;text-decoration:none;color:var(--brand)}
 .logo b{display:grid;place-items:center;width:36px;height:36px;border-radius:9px;background:var(--brand);color:var(--accent)}
+.logo .lt{display:flex;flex-direction:column;line-height:1.05}
+.logo .by{display:flex;align-items:center;gap:5px;font-size:.62rem;font-weight:600;color:var(--muted);letter-spacing:.02em;margin-top:3px}
+.logo .by img{height:20px;border-radius:3px;background:#fff}
+.g5{grid-template-columns:repeat(5,1fr)}
+.price .reg{font-size:.85rem;color:var(--muted)}
+.price .amt small{white-space:nowrap}
+.price .g5 .amt{font-size:1.7rem}
+.price .g5 .btn{padding:12px 14px;font-size:.95rem;white-space:nowrap}
+.price .reg s{opacity:.8}
+.sec{background:linear-gradient(180deg,#f7f5fb,#efeaf8)}
+.badges{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.badge{background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:9px 18px;font-weight:700;color:var(--brand);font-size:.9rem}
+@media (max-width:1100px){.g5{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:620px){.g5{grid-template-columns:1fr}}
 .nav nav a{margin-left:22px;text-decoration:none;color:var(--muted);font-weight:500}
 .nav nav a:hover{color:var(--brand)}
 .btn{display:inline-block;padding:13px 26px;border-radius:999px;font-weight:700;text-decoration:none;transition:transform .15s}
@@ -92,11 +106,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
 
 <header>
   <div class="wrap nav">
-    <a class="logo" href="#top"><b>S</b>SideKaro</a>
+    <a class="logo" href="#top" aria-label="SideKaro – a product by Raven Infotech"><b>S</b><span class="lt">SideKaro<span class="by"><img src="raven-logo.png" alt="Raven Infotech logo">A product by Raven Infotech</span></span></a>
     <nav>
       <a href="#how">How it works</a>
       <a href="#societies">Societies</a>
       <a href="#pricing">Pricing</a>
+      <a href="#security">Security</a>
       <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
       <a href="https://www.instagram.com/sidekaro/" target="_blank" rel="noopener" aria-label="SideKaro on Instagram">Instagram</a>
@@ -133,7 +148,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
       <div class="grid g3">
         <div class="card"><div class="n">1</div><h3>Register &amp; get your QR</h3><p>Sign up with your mobile number (OTP verified), add your car or bike, and download your QR code. Print it at any local print shop for ₹5–10 and stick it on your windscreen.</p></div>
         <div class="card"><div class="n">2</div><h3>Someone scans it</h3><p>Anyone your vehicle is blocking scans the QR with their phone camera. It opens in the browser – no app to install. They verify with a one-time password, which keeps spam away.</p></div>
-        <div class="card"><div class="n">3</div><h3>You get alerted</h3><p>Free users get an instant WhatsApp alert. Paid users can also receive a masked call – the caller sees a virtual number, never yours, and you never see theirs.</p></div>
+        <div class="card"><div class="n">3</div><h3>You get alerted</h3><p>Your phone rings through a masked call – the caller sees a virtual number, never yours, and you never see theirs. Paid plans also get WhatsApp fallback alerts if you miss the call.</p></div>
       </div>
     </div>
   </section>
@@ -147,7 +162,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
         <div class="card"><div class="n">🔒</div><h3>Number hidden</h3><p>Your real number is never printed on the sticker or shown to the caller.</p></div>
         <div class="card"><div class="n">✔</div><h3>OTP-verified callers</h3><p>Every person who scans must verify with an OTP before they can reach you.</p></div>
         <div class="card"><div class="n">☎</div><h3>Masked calls</h3><p>Calls run through a virtual number, so neither side sees the other's number.</p></div>
-        <div class="card"><div class="n">🛡</div><h3>Data handled carefully</h3><p>We store only what is needed to run the service, and nothing is sold.</p></div>
+        <div class="card"><div class="n">🛡</div><h3>Encrypted &amp; protected</h3><p>Your data is encrypted and access-controlled. <a href="#security" style="color:var(--accent)">See how we protect it →</a></p></div>
       </div>
     </div>
   </section>
@@ -169,35 +184,68 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
   <section id="pricing" class="price" style="background:#fff">
     <div class="wrap">
       <span class="kicker">Pricing</span>
-      <h2>Simple plans. Start free.</h2>
-      <p class="lead">Calling is available on paid plans. Free users get WhatsApp alerts.</p>
-      <div class="grid g4">
+      <h2>Simple plans. Launch offers live.</h2>
+      <p class="lead">Choose a personal or family plan for masked calling, or contact us for your society.</p>
+      <div class="grid g5">
         <div class="card">
           <h3>Free</h3>
           <div class="amt">₹0</div>
-          <ul><li>1 vehicle</li><li>QR code to print</li><li>WhatsApp alert when scanned</li><li class="no">Masked calls</li></ul>
-          <a class="btn btn-dark" href="tel:+917827545186">Call to pre-register</a>
+          <ul><li>1 vehicle</li><li>3 masked calls total</li><li>1 member (owner)</li><li>Printable QR tag</li></ul>
+          <a class="btn btn-dark" href="tel:+917827545186">📞 Pre-register</a>
         </div>
         <div class="card hot">
           <h3>Personal</h3>
           <div class="amt">₹99 <small>/ year</small></div>
-          <ul><li>1 vehicle</li><li>WhatsApp alerts</li><li>Masked calls</li><li>OTP-verified callers</li></ul>
-          <a class="btn btn-primary" href="tel:+917827545186">Call to pre-register</a>
+          <div class="reg">Launch offer · regular <s>₹199 / year</s></div>
+          <ul><li>Up to 2 vehicles (car + bike)</li><li>15 masked calls / month</li><li>1 member (owner)</li><li>WhatsApp fallback alerts</li></ul>
+          <a class="btn btn-primary" href="tel:+917827545186">📞 Pre-register</a>
         </div>
         <div class="card">
           <h3>Family</h3>
           <div class="amt">₹299 <small>/ year</small></div>
-          <ul><li>Up to 4 vehicles</li><li>Car + bikes</li><li>WhatsApp alerts</li><li>Masked calls</li></ul>
-          <a class="btn btn-dark" href="tel:+917827545186">Call to pre-register</a>
+          <div class="reg">Launch offer · regular <s>₹399 / year</s></div>
+          <ul><li>Up to 4 vehicles (car + bikes)</li><li>40 masked calls / month</li><li>Up to 4 members (owner + 3)</li><li>WhatsApp fallback alerts</li></ul>
+          <a class="btn btn-dark" href="tel:+917827545186">📞 Pre-register</a>
         </div>
         <div class="card">
-          <h3>Society</h3>
-          <div class="amt">₹999 <small>/ month onwards</small></div>
-          <ul><li>Guard access</li><li>Bulk QR stickers</li><li>All resident vehicles</li><li>Free 30-day pilot</li></ul>
+          <h3>5-Year</h3>
+          <div class="amt">₹799 <small>/ 5 years</small></div>
+          <div class="reg">Best long-term value</div>
+          <ul><li>Up to 4 vehicles</li><li>20 masked calls / month</li><li>Up to 4 members (owner + 3)</li><li>WhatsApp fallback alerts</li></ul>
+          <a class="btn btn-dark" href="tel:+917827545186">📞 Pre-register</a>
+        </div>
+        <div class="card">
+          <h3>RWA</h3>
+          <div class="amt">Call us</div>
+          <div class="reg">For housing societies</div>
+          <ul><li>Guard access</li><li>Bulk QR stickers</li><li>All resident vehicles</li><li>Custom pricing by flat count</li></ul>
           <a class="btn btn-dark" href="#contact">Talk to sales</a>
         </div>
       </div>
-      <p class="note">Prices in Indian Rupees. GST as applicable. Society pricing depends on the number of flats.</p>
+      <p class="note">Prices in Indian Rupees. GST as applicable. Launch-offer prices apply for a limited period.</p>
+    </div>
+  </section>
+
+  <section id="security" class="sec">
+    <div class="wrap">
+      <span class="kicker">Data security &amp; compliance</span>
+      <h2>Your data is encrypted. Your number stays private.</h2>
+      <p class="lead">SideKaro is built on privacy-by-design principles. Your personal details are protected with enterprise-grade security, and Raven Infotech treats your data as a responsibility, not a product.</p>
+      <div class="grid g3">
+        <div class="card"><div class="n">🔐</div><h3>Encryption in transit &amp; at rest</h3><p>All traffic is secured with TLS (HTTPS), and stored data is encrypted at rest, so your information is unreadable to outsiders.</p></div>
+        <div class="card"><div class="n">🎭</div><h3>Number masking</h3><p>Phone numbers are never exposed to callers, guards or other users. Every call is bridged through a masked virtual number.</p></div>
+        <div class="card"><div class="n">👤</div><h3>Role-based access control</h3><p>Personal data is accessible only to authorised systems on a strict need-to-know basis – no other user can view your details.</p></div>
+        <div class="card"><div class="n">☁️</div><h3>Compliant cloud hosting</h3><p>SideKaro runs on cloud infrastructure certified to ISO/IEC 27001 and compliant with GDPR, with high availability and secure data centres.</p></div>
+        <div class="card"><div class="n">📉</div><h3>Data minimisation</h3><p>We collect only what is needed to connect a caller with a vehicle owner. Your data is never sold or shared for advertising.</p></div>
+        <div class="card"><div class="n">🇮🇳</div><h3>DPDP Act 2023 aligned</h3><p>Consent-based processing in line with India's Digital Personal Data Protection Act, with the right to access and delete your data on request.</p></div>
+      </div>
+      <div class="badges">
+        <span class="badge">🔒 TLS / HTTPS encrypted</span>
+        <span class="badge">ISO/IEC 27001 certified cloud</span>
+        <span class="badge">GDPR-compliant infrastructure</span>
+        <span class="badge">DPDP Act 2023 aligned</span>
+        <span class="badge">OTP-verified access</span>
+      </div>
     </div>
   </section>
 
@@ -207,8 +255,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
       <h2>Questions, answered</h2>
       <details><summary>Will my phone number be visible to anyone?</summary><p>No. Your number is never printed on the QR sticker and never shown to the person who scans it. Calls go through a masked virtual number.</p></details>
       <details><summary>Does the person scanning need to install an app?</summary><p>No. They scan with their phone camera, the page opens in the browser, and they verify with an OTP.</p></details>
-      <details><summary>What do free users get?</summary><p>Free users get a WhatsApp alert whenever someone scans their QR about their vehicle. Masked calling is available on paid plans starting at ₹99 per year.</p></details>
+      <details><summary>What do free users get?</summary><p>The Free plan covers 1 vehicle with 3 masked calls in total and a printable QR tag. Paid plans start at ₹99 per year (launch offer) with more vehicles, monthly masked calls and WhatsApp fallback alerts.</p></details>
       <details><summary>How do I get the QR sticker?</summary><p>Download your QR from the app and print it at any local print shop for around ₹5–10. Societies can order branded stickers in bulk through our sales team.</p></details>
+      <details><summary>Is my personal data safe?</summary><p>Yes. Data is encrypted in transit and at rest, phone numbers are always masked, and access is restricted on a need-to-know basis. SideKaro is hosted on ISO/IEC 27001 certified, GDPR-compliant cloud infrastructure and follows India's DPDP Act 2023.</p></details>
       <details><summary>Why do callers need an OTP?</summary><p>OTP verification makes sure a real person is reaching out, and it stops spam and prank calls.</p></details>
       <details><summary>Is SideKaro available outside Delhi NCR?</summary><p>We are launching in Delhi NCR first, and more cities are coming soon. Write to us if you want SideKaro in your city or society.</p></details>
     </div>
