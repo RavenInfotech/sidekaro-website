@@ -98,6 +98,17 @@ details p{color:var(--muted);margin-top:10px}
 .contact .lines a{display:block;font-size:1.15rem;font-weight:700;text-decoration:none;margin:8px 0;color:var(--accent)}
 footer{padding:36px 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
+
+.sk-footer{padding:36px 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);background:#fff}
+.sk-footer .fcols{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.sk-footer .fco{line-height:1.7;max-width:640px}
+.sk-footer .fbrand{color:var(--brand)}
+.sk-footer a{color:var(--brand2);text-decoration:none}
+.sk-footer a:hover{text-decoration:underline}
+.sk-footer .flinks{display:flex;flex-wrap:wrap;gap:10px 18px;align-content:flex-start;max-width:360px}
+.sk-footer .flinks a{font-weight:600}
+.sk-footer .fcopy{margin-top:18px;font-size:.82rem}
+.price .gst{font-size:.85rem;color:var(--brand2);font-weight:600;margin-top:2px}
 @media (max-width:900px){.g4{grid-template-columns:repeat(2,1fr)}.hero .wrap,.contact{grid-template-columns:1fr}.sticker{margin-top:20px}}
 @media (max-width:620px){.g3,.g4{grid-template-columns:1fr}.nav nav{display:none}section{padding:60px 0}.hero{padding:56px 0 64px}.contact{padding:32px 24px}}
 </style>
@@ -113,7 +124,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
       <a href="#pricing">Pricing</a>
       <a href="#security">Security</a>
       <a href="#faq">FAQ</a>
-      <a href="#contact">Contact</a>
+      <a href="/contact">Contact</a>
       <a href="https://www.instagram.com/sidekaro/" target="_blank" rel="noopener" aria-label="SideKaro on Instagram">Instagram</a>
     </nav>
   </div>
@@ -195,21 +206,24 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
         </div>
         <div class="card hot">
           <h3>Personal</h3>
-          <div class="amt">₹99 <small>/ year</small></div>
-          <div class="reg">Launch offer · regular <s>₹199 / year</s></div>
+          <div class="amt">₹99 <small>/ year + GST</small></div>
+          <div class="gst">₹116.82 total incl. 18% GST</div>
+          <div class="reg">Launch offer till 31 Mar 2027 · regular <s>₹199 / year</s> + GST</div>
           <ul><li>Up to 2 vehicles (car + bike)</li><li>15 masked calls / month</li><li>1 member (owner)</li><li>WhatsApp fallback alerts</li></ul>
           <a class="btn btn-primary" href="tel:+917827545186">📞 Pre-register</a>
         </div>
         <div class="card">
           <h3>Family</h3>
-          <div class="amt">₹299 <small>/ year</small></div>
-          <div class="reg">Launch offer · regular <s>₹399 / year</s></div>
+          <div class="amt">₹299 <small>/ year + GST</small></div>
+          <div class="gst">₹352.82 total incl. 18% GST</div>
+          <div class="reg">Launch offer till 31 Mar 2027 · regular <s>₹399 / year</s> + GST</div>
           <ul><li>Up to 4 vehicles (car + bikes)</li><li>40 masked calls / month</li><li>Up to 4 members (owner + 3)</li><li>WhatsApp fallback alerts</li></ul>
           <a class="btn btn-dark" href="tel:+917827545186">📞 Pre-register</a>
         </div>
         <div class="card">
           <h3>5-Year</h3>
-          <div class="amt">₹799 <small>/ 5 years</small></div>
+          <div class="amt">₹799 <small>/ 5 years + GST</small></div>
+          <div class="gst">₹942.82 total incl. 18% GST</div>
           <div class="reg">Best long-term value</div>
           <ul><li>Up to 4 vehicles</li><li>20 masked calls / month</li><li>Up to 4 members (owner + 3)</li><li>WhatsApp fallback alerts</li></ul>
           <a class="btn btn-dark" href="tel:+917827545186">📞 Pre-register</a>
@@ -222,7 +236,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
           <a class="btn btn-dark" href="#contact">Talk to sales</a>
         </div>
       </div>
-      <p class="note">Prices in Indian Rupees. GST as applicable. Launch-offer prices apply for a limited period.</p>
+      <p class="note">Prices in Indian Rupees, shown exclusive of GST; totals include 18% GST. Launch-offer prices valid till 31 March 2027. Plans do <strong>not</strong> renew automatically – no auto-debit; we remind you before your plan expires. 7-day refund window – see our <a href="/refund">Refund &amp; Cancellation Policy</a>.</p>
     </div>
   </section>
 
@@ -258,6 +272,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
       <details><summary>What do free users get?</summary><p>The Free plan covers 1 vehicle with 3 masked calls in total and a printable QR tag. Paid plans start at ₹99 per year (launch offer) with more vehicles, monthly masked calls and WhatsApp fallback alerts.</p></details>
       <details><summary>How do I get the QR sticker?</summary><p>Download your QR from the app and print it at any local print shop for around ₹5–10. Societies can order branded stickers in bulk through our sales team.</p></details>
       <details><summary>Is my personal data safe?</summary><p>Yes. Data is encrypted in transit and at rest, phone numbers are always masked, and access is restricted on a need-to-know basis. SideKaro is hosted on ISO/IEC 27001 certified, GDPR-compliant cloud infrastructure and follows India's DPDP Act 2023.</p></details>
+      <details><summary>Is SideKaro an emergency service?</summary><p>No. In an emergency, call <strong>112</strong>. SideKaro helps you reach a vehicle owner privately, but we cannot guarantee that the owner will answer or move the vehicle.</p></details>
+      <details><summary>Where should I stick the QR sticker?</summary><p>Place it where it does not block the driver's view or cover the number plate – for example, a corner of the rear windscreen or a side window. Make sure it is easy to scan from outside the car.</p></details>
       <details><summary>Why do callers need an OTP?</summary><p>OTP verification makes sure a real person is reaching out, and it stops spam and prank calls.</p></details>
       <details><summary>Is SideKaro available outside Delhi NCR?</summary><p>We are launching in Delhi NCR first, and more cities are coming soon. Write to us if you want SideKaro in your city or society.</p></details>
     </div>
@@ -281,10 +297,20 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
   </section>
 </main>
 
-<footer>
+<footer class="sk-footer">
   <div class="wrap">
-    <div><strong style="color:var(--brand)">SideKaro</strong> – A product of <strong>Raven Infotech Private Limited</strong>, New Delhi, India.</div>
-    <div><a href="https://www.instagram.com/sidekaro/" target="_blank" rel="noopener" style="text-decoration:none;color:var(--brand);font-weight:700">📸 Follow @sidekaro</a> · © 2026 Raven Infotech Private Limited. All rights reserved.</div>
+    <div class="fcols">
+      <div class="fco">
+        <strong class="fbrand">SideKaro</strong> – a product of <strong>RAVEN INFOTECH PRIVATE LIMITED</strong><br>
+        Registered office: C-9/49, Second Floor, Yamuna Vihar, Garhi Mandu, East Delhi, Delhi – 110053, India<br>
+        CIN: U62020DL2026PTC470801 · GSTIN: 07AAQCR3451H1Z4<br>
+        <a href="mailto:sales@raveninfotech.com">sales@raveninfotech.com</a> · <a href="tel:+917827545186">+91-7827545186</a> · <a href="https://www.instagram.com/sidekaro/" target="_blank" rel="noopener">Instagram @sidekaro</a>
+      </div>
+      <nav class="flinks" aria-label="Policies">
+        <a href="/terms">Terms</a><a href="/privacy">Privacy</a><a href="/refund">Refund &amp; Cancellation</a><a href="/shipping">Shipping &amp; Delivery</a><a href="/contact">Contact</a>
+      </nav>
+    </div>
+    <div class="fcopy">© 2026 Raven Infotech Private Limited. All rights reserved.</div>
   </div>
 </footer>
 
